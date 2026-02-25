@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bx25eqqsfk0js"]
+
+[ext_resource type="Script" uid="uid://dmj5siid4gfuc" path="res://scripts/bullet.gd" id="1_mkf8s"]
+[ext_resource type="Texture2D" uid="uid://cxh818vwmdra8" path="res://assets/bullet.png" id="2_y25gk"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_l5glv"]
+
+[node name="Bullet" type="Area2D" unique_id=669730143]
+script = ExtResource("1_mkf8s")
+damage = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=816128238]
+position = Vector2(-0.999997, -1.0000015)
+scale = Vector2(0.52000004, 0.52000004)
+texture = ExtResource("2_y25gk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=296547504]
+shape = SubResource("CircleShape2D_l5glv")
+
+[node name="LifeTimer" type="Timer" parent="." unique_id=2136257504]

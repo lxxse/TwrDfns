@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://biukxvhgxh4y1"]
+
+[ext_resource type="Script" uid="uid://ch5qp4clr77s2" path="res://scripts/tower.gd" id="1_ay4al"]
+[ext_resource type="Texture2D" uid="uid://nrs7xquib5ay" path="res://assets/Tower.png" id="2_ay4al"]
+[ext_resource type="PackedScene" uid="uid://bx25eqqsfk0js" path="res://scenes/bullet.tscn" id="2_ktxwe"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qrbg1"]
+radius = 150.0
+
+[node name="Tower" type="Node2D" unique_id=702136534]
+script = ExtResource("1_ay4al")
+bullet_scene = ExtResource("2_ktxwe")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1978116782]
+position = Vector2(1.9999971, 2.861023e-06)
+scale = Vector2(2.0400002, 2.0400002)
+texture = ExtResource("2_ay4al")
+
+[node name="RangeArea" type="Area2D" parent="." unique_id=922274881]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RangeArea" unique_id=1127355429]
+shape = SubResource("CircleShape2D_qrbg1")
+
+[node name="ShootTimer" type="Timer" parent="." unique_id=23613619]
+autostart = true
